@@ -4,4 +4,5 @@ Short posts on design choices that decide whether AI agents can be trusted.
 
 | Date | Post |
 | --- | --- |
+| 2026-12-05 | [Stop killing looping agents. Steer them instead.](./stop-killing-looping-agents-steer-them-instead/) |
 | 2026-12-05 | [Your agents said "no bugs found". One of them never finished.](./your-agents-said-no-bugs-found-one-of-them-never-finished/) |
