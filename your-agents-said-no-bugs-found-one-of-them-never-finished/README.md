@@ -158,4 +158,3 @@ The one-line version: a missing branch can never weaken "I found one", and "ther
 
 **How does your orchestrator handle a branch that never comes back?** Wait for all, take a quorum, or pass along a "1 failed" note? I'd like to hear what you've seen go wrong. Reply in the comments, or open an issue on the [code for this post](https://github.com/shashanka300/blogs).
 
-*Shashanka builds agentic AI systems and writes about the small design choices that decide whether agents can be trusted. More posts at [github.com/shashanka300/blogs](https://github.com/shashanka300/blogs).*
