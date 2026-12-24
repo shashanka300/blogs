@@ -1,4 +1,4 @@
-# Your KV cache benchmark is throwing away the question.
+# How to benchmark LLM KV cache eviction: 5 checks
 
 *Dec 24, 2026 · Shashanka*
 
