@@ -4,6 +4,7 @@ Short posts on design choices that decide whether AI agents can be trusted.
 
 | Date | Post |
 | --- | --- |
+| 2026-12-24 | [Don't repair the whole cache. Keep one layer.](./dont-repair-the-whole-cache-keep-one-layer/) |
 | 2026-12-24 | [Your KV cache benchmark is throwing away the question.](./your-kv-cache-benchmark-is-throwing-away-the-question/) |
 | 2026-12-05 | [Your agent queue is serving the wrong task first.](./your-agent-queue-is-serving-the-wrong-task-first/) |
 | 2026-12-05 | [Stop killing looping agents. Steer them instead.](./stop-killing-looping-agents-steer-them-instead/) |
