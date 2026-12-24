@@ -96,7 +96,7 @@ I had tested on short answers of around 300 tokens. The reason to evict at all i
 
 It came last in both columns. The baseline I had "beaten" 98 to 8 earlier that day now won 23 to 8.
 
-The winner also depends on the row. Per-layer H2O is best at 25% and "question + recent" is best at 10%. On short problems it was "question + numbers + recent" or mine. Four settings, and no rule wins more than one. If I had stopped at any single table, I'd have reported a different best method.
+The winner also depends on the column. Per-layer H2O is best at 25% and "question + recent" is best at 10%. On short problems it was "question + numbers + recent" or mine. Four settings, and no rule wins more than one. If I had stopped at any single table, I'd have reported a different best method.
 
 ## Five checks for your own benchmark
 
