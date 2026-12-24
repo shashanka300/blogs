@@ -2,11 +2,11 @@
 
 *Dec 24, 2026 · Shashanka*
 
-On 24 December I had the kind of result you want three weeks before a conference deadline. I had trained a small rule that decides which tokens a language model can forget. On 141 maths problems it got 98 right. My version of H2O, a well-known published rule, got 3.
+You give every KV cache eviction rule the same budget: keep 50% of the old tokens. It looks like a fair test. But if that 50% is counted from the tokens seen so far, half the question is gone before the model writes its first word.
 
-Within the hour I had withdrawn the result. The model was the same and so were the rules. What changed was one line that said how much memory each rule was allowed to use.
+I fell for this. On 141 maths problems, my trained rule got 98 right and my version of H2O, a well-known published rule, got 3. Then I gave every rule a fixed amount of memory instead, and a rule you can write in one line beat mine.
 
-This is what went wrong, how I found it, and the checks I now run before I believe a number like that.
+Here is how the budget broke the test, and five checks that would have caught it.
 
 ## Looped models need four times the cache
 
@@ -94,7 +94,7 @@ I had tested on short answers of around 300 tokens. The reason to evict at all i
 | **Mine** | 1 | 8 |
 | *Full cache* | *33* | *33* |
 
-It came last in both columns. The baseline I had "beaten" 98 to 8 earlier that day now won 23 to 8.
+It came last in both columns. The baseline I had "beaten" 98 to 8 now won 23 to 8.
 
 The winner also depends on the column. Per-layer H2O is best at 25% and "question + recent" is best at 10%. On short problems it was "question + numbers + recent" or mine. Four settings, and no rule wins more than one. If I had stopped at any single table, I'd have reported a different best method.
 
