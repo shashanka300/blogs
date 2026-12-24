@@ -1,4 +1,4 @@
-# Don't repair the whole cache. Keep one layer.
+# How to cut a looped LLM's KV cache by 74% without retraining
 
 *Dec 24, 2026 · Shashanka*
 
