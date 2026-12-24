@@ -41,7 +41,17 @@ On the problems where only one of us was right, my rule beat shared H2O 96 to 1.
 
 But 3 out of 141 is not a weak baseline. It's a broken one. H2O is a respected method, and losing half the old tokens shouldn't destroy it. So before writing anything up, I read what it had actually generated.
 
-The answers were fluent, well organised and wrong in the same way. A duck that lays 16 eggs a day now laid 3. A 60 metre sprint had become 100 metres. The model wasn't failing at maths. It could no longer see the question.
+The answers were fluent, well organised and wrong in the same way. The steps made sense, but the numbers weren't the ones in the question:
+
+- **Ducks.** They lay 16 eggs a day in the question. In the answer they lay 3.
+- **A download.** A 200 GB file at 2 GB a minute became an 8 GB file at 1 GB a minute.
+- **Dog walking.** 10 dogs at half an hour each became 3 dogs at an hour each.
+- **A house flip.** An $80,000 house with $50,000 of repairs became a $100,000 house with $20,000 of repairs.
+- **A sprint.** 60 metres became 100.
+
+The duck answer even complained that "the problem does not specify the price per egg". It does: $2.
+
+The model wasn't failing at maths. It could no longer see the question, so it made up numbers that sounded right.
 
 ## The budget cut the question in half
 
